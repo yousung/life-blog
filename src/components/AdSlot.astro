@@ -61,6 +61,7 @@ const id = `ad-${slot}`;
       var target = headings[beforeHeading - 1];
       if (target && target.parentNode) target.parentNode.insertBefore(el, target);
     }
+    if (!window.__isLiveHost) return;
     try {
       (window.adsbygoogle = window.adsbygoogle || []).push({});
     } catch (e) {

@@ -2,6 +2,8 @@ export const SITE_TITLE = '방송 건강노트';
 export const SITE_DESCRIPTION = 'TV 건강 프로그램에서 다룬 혈압·혈당·관절·뇌 건강 정보를 50대 이후 눈높이에 맞춰 크게, 쉽게, 출처와 함께 정리합니다.';
 export const SITE_URL = 'https://health.lovizu.com';
 export const SITE_AUTHOR = 'lovizu';
+// Ads and GA load only when the page is opened on this host (not localhost / LAN preview), to avoid invalid traffic
+export const LIVE_HOST = new URL(SITE_URL).hostname;
 
 // Google AdSense (account pub-1322828698634218, site lovizu.com covers health.lovizu.com)
 export const ADSENSE_CLIENT = 'ca-pub-1322828698634218';

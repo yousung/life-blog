@@ -1,5 +1,5 @@
 ---
-import { SITE_AUTHOR, SITE_DESCRIPTION, SITE_TITLE, SITE_URL, NAV_ITEMS, ADSENSE_CLIENT, GA_MEASUREMENT_ID, NAVER_ANALYTICS_ID, NAVER_SITE_VERIFICATION } from '../consts';
+import { SITE_AUTHOR, SITE_DESCRIPTION, SITE_TITLE, SITE_URL, NAV_ITEMS, ADSENSE_CLIENT, GA_MEASUREMENT_ID, NAVER_ANALYTICS_ID, NAVER_SITE_VERIFICATION, LIVE_HOST } from '../consts';
 import '../styles/global.css';
 
 interface Props {
@@ -99,17 +99,26 @@ const jsonLd = type === 'article'
     {tags.map((tag) => <meta property="article:tag" content={tag} />)}
     <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)} />
     {(Array.isArray(extraJsonLd) ? extraJsonLd : extraJsonLd ? [extraJsonLd] : []).map((ld) => <script type="application/ld+json" is:inline set:html={JSON.stringify(ld)} />)}
-    {GA_MEASUREMENT_ID && <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}></script>}
-    {GA_MEASUREMENT_ID && (
-      <script is:inline define:vars={{ gaId: GA_MEASUREMENT_ID }}>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        window.gtag = gtag;
-        gtag('js', new Date());
-        gtag('config', gaId);
-      </script>
-    )}
-    <script is:inline async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`} crossorigin="anonymous"></script>
+    <script is:inline define:vars={{ gaId: GA_MEASUREMENT_ID, adClient: ADSENSE_CLIENT, liveHost: LIVE_HOST }}>
+      window.__isLiveHost = location.hostname === liveHost;
+      if (window.__isLiveHost) {
+        if (gaId) {
+          var ga = document.createElement('script');
+          ga.async = true;
+          ga.src = 'https://www.googletagmanager.com/gtag/js?id=' + gaId;
+          document.head.appendChild(ga);
+          window.dataLayer = window.dataLayer || [];
+          window.gtag = function(){dataLayer.push(arguments);};
+          gtag('js', new Date());
+          gtag('config', gaId);
+        }
+        var ad = document.createElement('script');
+        ad.async = true;
+        ad.crossOrigin = 'anonymous';
+        ad.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + adClient;
+        document.head.appendChild(ad);
+      }
+    </script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
