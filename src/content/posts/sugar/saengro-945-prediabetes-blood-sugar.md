@@ -3,7 +3,7 @@ title: "생로병사의 비밀 945회 당뇨병 전단계 수치·혈당 낮추�
 slug: "saengro-945-prediabetes-blood-sugar"
 description: "생로병사의 비밀 945회 당뇨병 전단계 편. 공복혈당·당화혈색소 기준과 빠른 식사, 식후 과일, 식후 바로 눕기 같은 습관을 고치는 법을 질병관리청 기준과 연구로 알려 드립니다."
 date: "2025-04-02"
-updatedDate: "2026-11-22"
+updatedDate: "2026-11-29"
 status: "published"
 category: "sugar"
 program: "생로병사의 비밀"
@@ -133,6 +133,8 @@ KBS 1TV 「생로병사의 비밀」 945회 '당뇨병 전단계, 당신의 식�
 - 목마름, 소변량 증가, 이유 없는 체중 감소가 있으면 미루지 말고 진료를 받으세요.
 - 무릎·허리 통증이나 심장 질환이 있다면 운동 강도를 의사와 먼저 정하세요.
 - 콩팥 질환이 있으면 단백질·과일 섭취량을 의료진과 상의해야 합니다.
+
+혈당 관리는 다른 건강 문제와도 이어집니다. 질병관리청은 당뇨병을 백내장 위험을 높이는 질환으로, 또 몸이 가려울 수 있는 원인 질환의 하나로 안내합니다. 더 궁금하다면 [백내장 초기증상](/posts/mumul-2025-09-15-cataract-early-symptoms/), [노인 소양증 원인](/posts/saengro-1012-senile-pruritus-itching/), [돌발성 난청 증상과 골든타임](/posts/saengro-1011-sudden-hearing-loss/), [중성지방 정상수치·낮추는 법](/posts/saengro-2023-03-29-triglycerides/) 글을 함께 보세요. 당뇨로 발 감각이 둔한 분이 족욕·찜질을 조심해야 하는 이유는 [발바닥 통증 원인](/posts/saengro-1007-plantar-fasciitis-foot-pain/) 글에 있습니다.
 
 ## 정리: 전단계는 되돌릴 기회가 있는 시기
 

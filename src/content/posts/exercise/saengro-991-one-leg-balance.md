@@ -3,7 +3,7 @@ title: "생로병사의 비밀 991회 한 발 서기 균형 운동｜10초 버�
 slug: "saengro-991-one-leg-balance"
 description: "생로병사의 비밀 991회는 많이 걸어도 한 발 서기는 어려울 수 있다고 짚었습니다. 3주 균형 훈련 사례와 집에서 의자·벽을 잡고 하는 한 발 서기 운동법, 주의할 점을 알려 드립니다."
 date: "2026-04-29"
-updatedDate: "2026-11-22"
+updatedDate: "2026-11-29"
 status: "published"
 category: "exercise"
 program: "생로병사의 비밀"
@@ -112,7 +112,7 @@ KBS 1TV 「생로병사의 비밀」 991회 '한 발로 서면 수명이 보인�
 - **혈압약·안정제·근육이완제 등을 드시는 분**: 질병관리청은 일부 약이 어지럼을 일으켜 낙상 위험을 높일 수 있다고 안내합니다. **약은 임의로 끊지 말고** 담당 의사나 약사와 상의하세요.
 - **최근 넘어진 적이 있거나 자주 휘청거리는 분**: 혼자 연습하기보다 재활의학과 등에서 균형 평가를 받아 보세요.
 
-걸을 때 균형을 돕는 보조기구가 필요하다면 [지팡이 높이·짚는 법](/posts/mumul-2026-11-12-cane-walker-height/)을, 다리 근육을 키우는 운동은 [근감소증 운동법](/posts/guhasin-11-sarcopenia-exercise/)을 함께 참고하세요.
+걸을 때 균형을 돕는 보조기구가 필요하다면 [지팡이 높이·짚는 법](/posts/mumul-2026-11-12-cane-walker-height/)을, 다리 근육을 키우는 운동은 [근감소증 운동법](/posts/guhasin-11-sarcopenia-exercise/)을 함께 참고하세요. 발바닥이 아파 오래 서 있기 힘들다면 [발바닥 통증 원인과 족저근막염 스트레칭](/posts/saengro-1007-plantar-fasciitis-foot-pain/)을, 넘어졌을 때 뼈가 부러질까 걱정된다면 [골다공증 수치 T점수 보는 법](/posts/saengro-942-osteoporosis-t-score/)도 함께 보세요.
 
 ## 정리: 오늘 의자 옆에서 10초부터
 
