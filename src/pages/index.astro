@@ -13,7 +13,7 @@ const categories = Object.entries(CATEGORY_LABELS).map(([key, label]) => ({
   label,
   description: CATEGORY_DESCRIPTIONS[key],
   count: posts.filter((post) => post.data.category === key).length
-}));
+})).filter((category) => category.count > 0);
 ---
 
 <BaseLayout title={SITE_TITLE} description={SITE_DESCRIPTION}>

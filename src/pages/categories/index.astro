@@ -1,8 +1,11 @@
 ---
+import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { CATEGORY_LABELS, CATEGORY_DESCRIPTIONS } from '../../consts';
+import { getPublishedPosts } from '../../utils/posts';
 
-const categories = Object.entries(CATEGORY_LABELS);
+const populated = new Set(getPublishedPosts(await getCollection('posts')).map((post) => post.data.category));
+const categories = Object.entries(CATEGORY_LABELS).filter(([key]) => populated.has(key));
 ---
 
 <BaseLayout title="증상·주제별 보기" description="혈압, 혈당, 관절, 뇌 건강, 수면 등 증상과 주제별로 TV 건강 방송 정리 글을 모았습니다.">
