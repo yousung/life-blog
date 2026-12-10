@@ -6,7 +6,9 @@ import { CATEGORY_LABELS, CATEGORY_DESCRIPTIONS } from '../../consts';
 import { getPublishedPosts } from '../../utils/posts';
 
 export async function getStaticPaths() {
-  return Object.keys(CATEGORY_LABELS).map((category) => ({ params: { category } }));
+  const posts = getPublishedPosts(await getCollection('posts'));
+  const populated = new Set(posts.map((post) => post.data.category));
+  return Object.keys(CATEGORY_LABELS).filter((category) => populated.has(category)).map((category) => ({ params: { category } }));
 }
 
 const { category } = Astro.params;
