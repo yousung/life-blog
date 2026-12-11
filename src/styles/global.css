@@ -127,6 +127,7 @@ main.shell { padding-block: clamp(1.25rem, 3vw, 2.5rem) clamp(2rem, 5vw, 4rem); 
 .notice { margin: 1.6rem 0; padding: 1rem 1.2rem; border-radius: 14px; }
 .notice--health { background: var(--warn-bg); border: 1px solid var(--warn-line); }
 .notice--health strong { display: block; margin-bottom: .2rem; }
+.article-policy { margin: 1.2rem 0; font-size: .98rem; color: var(--muted); }
 .notice--health p { margin: 0; font-size: .98rem; }
 .article-sources { margin: 1.6rem 0; padding: 1rem 1.2rem; border-radius: 14px; background: #fff; border: 1px solid var(--line); font-size: .95rem; }
 .article-sources h2 { margin: 0 0 .4rem; font-size: 1.1rem; }

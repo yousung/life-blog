@@ -14,7 +14,7 @@ const label = CATEGORY_LABELS[category ?? ''] ?? category;
 const posts = getPublishedPosts(await getCollection('posts')).filter((post) => post.data.category === category);
 ---
 
-<BaseLayout title={`${label} 건강 정보`} description={`${label} — ${CATEGORY_DESCRIPTIONS[category ?? ''] ?? ''}를 TV 건강 방송 기준으로 쉽게 정리했습니다.`}>
+<BaseLayout noindex={posts.length === 0} title={`${label} 건강 정보`} description={`${label} — ${CATEGORY_DESCRIPTIONS[category ?? ''] ?? ''}를 TV 건강 방송 기준으로 쉽게 정리했습니다.`}>
   <section class="article-header">
         <h1>{label}</h1>
     <p class="lead">{CATEGORY_DESCRIPTIONS[category ?? '']} · 글 {posts.length}개</p>
