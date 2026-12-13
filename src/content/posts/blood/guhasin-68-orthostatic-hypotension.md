@@ -32,6 +32,7 @@ source:
   - "질병관리청 국가건강정보포털 '저혈압'"
   - "질병관리청 국가건강정보포털 '실신'"
   - "질병관리청 이달의 건강정보 '냉방병과 기립저혈압 관리법'"
+  - "American Red Cross 'First Aid for Someone Unresponsive & Breathing'"
   - "Mol A 외. Orthostatic Hypotension and Falls in Older Adults. J Am Med Dir Assoc 2019"
   - "Logan A 외. Non-pharmacological interventions to treat orthostatic hypotension. JBI Evid Synth 2020"
   - "van Dijk N 외. Physical counterpressure maneuvers in preventing vasovagal syncope. J Am Coll Cardiol 2006"
@@ -140,6 +141,7 @@ EBS1 「귀하신 몸」 68화 '저혈압, 과연 문제일까?'(2024년 9월 7�
 - [질병관리청 국가건강정보포털 — 실신](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5853)
 - [질병관리청 국가건강정보포털 — 노인 고혈압](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6698)
 - 질병관리청 국가건강정보포털 이달의 건강정보 — 여름 문턱의 불청객, 냉방병과 기립저혈압 관리법
+- [미국 적십자사 — 반응이 없지만 숨 쉬는 사람의 응급처치(영문)](https://www.redcross.org/take-a-class/resources/learn-first-aid/unresponsive-and-breathing-person)
 
 ### 참고 문헌
 
