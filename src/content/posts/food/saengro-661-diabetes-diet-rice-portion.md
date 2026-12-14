@@ -124,7 +124,7 @@ KBS 1TV 「생로병사의 비밀」 661회 '당뇨를 이긴 사람들의 식�
 
 ## 이런 분은 밥부터 줄이지 마세요
 
-- **인슐린이나 설폰요소제(인슐린 분비를 늘리는 약)를 쓰는 분**: 식사량이 갑자기 줄면 저혈당이 올 수 있습니다. 식은땀, 떨림, 두근거림이 있으면 혈당을 재 보세요. 70mg/dL 미만이고 의식이 또렷하면 포도당 15~20g을 먹고 15분 뒤 다시 잽니다. 여전히 70mg/dL 미만이면 같은 양을 먹고 15분 뒤 재는 과정을 반복합니다. 의식이 없거나 스스로 삼키지 못하면 음식을 먹이지 말고 119에 신고하세요.
+- **인슐린이나 설폰요소제(인슐린 분비를 늘리는 약)를 쓰는 분**: 식사량이 갑자기 줄면 저혈당이 올 수 있습니다. 식은땀, 떨림, 두근거림이 있으면 혈당을 재 보세요. 70mg/dL 미만이고 의식이 또렷하면 포도당 15~20g을 먹고 15분 뒤 다시 잽니다. 여전히 70mg/dL 미만이면 같은 양을 먹고 15분 뒤 재는 과정을 반복합니다. 의식이 없거나 스스로 삼키지 못하면 음식을 먹이지 말고 119에 신고하세요. 질병관리청은 의식이 없는 저혈당에서 음식을 먹이면 기도로 넘어갈 위험이 있어 즉시 119에 연락해 병원으로 이송하라고 [국가건강정보포털 '당뇨병 합병증(급성 합병증_저혈당)'](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6900)에서 안내합니다.
 - **SGLT2 억제제(소변으로 당을 내보내는 약)를 드시는 분**: 탄수화물을 지나치게 제한하면 케토산증 위험이 있어 주의해야 합니다.
 - **식사량이 적은 고령자**: 질병관리청은 노인 당뇨병에서 하루 세끼를 규칙적으로 먹는 것이 가장 중요하다고 안내합니다. 잡곡밥이 씹기 힘들면 흰쌀밥이 나을 수 있습니다.
 - **콩팥병이 있는 분**: 단백질은 너무 많이 먹는 것도, 심하게 제한하는 것도 피해야 합니다. 콩팥 기능이 많이 떨어졌다면 채소·과일의 칼륨도 확인이 필요합니다. 수치 보는 법은 [콩팥 수치 글](/posts/saengro-2022-04-20-kidney-egfr-creatinine/)을 참고하세요.
@@ -146,6 +146,7 @@ KBS 1TV 「생로병사의 비밀」 661회 '당뇨를 이긴 사람들의 식�
 - [대한당뇨병학회 2025 당뇨병 진료지침 제9판(PDF)](https://diabetes.or.kr/bbs/download.php?code=guide&number=1522)
 - [질병관리청 국가건강정보포털 — 당뇨병](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5305)
 - [질병관리청 국가건강정보포털 — 노인 당뇨병](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5306)
+- [질병관리청 국가건강정보포털 — 당뇨병 합병증(급성 합병증_저혈당)](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6900)
 
 ### 참고 문헌
 
