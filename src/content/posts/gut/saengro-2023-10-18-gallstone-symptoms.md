@@ -1,7 +1,7 @@
 ---
 title: "생로병사의 비밀 담석증 증상｜오른쪽 윗배·등 통증, 지켜볼 담석과 치료할 담석"
 slug: "saengro-2023-10-18-gallstone-symptoms"
-description: "담석증은 대부분 증상이 없지만 오른쪽 윗배가 30분 넘게 아프거나 열·황달이 오면 바로 진료가 필요합니다. 생로병사의 비밀 방송과 질병관리청 기준으로 증상, 수술 기준, 예방 습관을 알기 쉽게 풀었습니다."
+description: "담석증은 대부분 증상이 없지만 오른쪽 윗배 통증이 심하거나 열·황달이 함께 오면 바로 진료가 필요합니다. 생로병사의 비밀 방송과 질병관리청 기준으로 증상, 수술 기준, 예방 습관을 알기 쉽게 풀었습니다."
 date: "2023-10-18"
 updatedDate: "2026-12-18"
 status: "published"
@@ -30,6 +30,7 @@ tags: ["담석증 증상", "담석증", "담낭염", "오른쪽 윗배 통증", 
 source:
   - "KBS 생로병사의 비밀 공식 유튜브 '내 몸의 치명적인 돌, 담석증'(2023년 10월 18일 방송) 하이라이트·클립"
   - "질병관리청 국가건강정보포털 담석증"
+  - "미국 국립당뇨병·소화기·신장질환연구소(NIDDK) 담석 증상과 원인"
   - "Alzoubi M 외 2026 PLoS One, Aune D 외 2016 J Phys Act Health"
 image: "/images/posts/saengro-2023-10-18-gallstone-symptoms/cover.webp"
 imageAlt: "소파에 앉아 오른쪽 윗배에 손을 대고 있는 50대 여성(이해를 돕기 위한 삽화)"
@@ -77,7 +78,7 @@ imageAlt: "소파에 앉아 오른쪽 윗배에 손을 대고 있는 50대 여�
 | 복통에 열·오한이 있음 | 바로 응급실 |
 | 눈 흰자위나 피부가 노래짐(황달) | 바로 응급실 |
 
-*증상 설명은 질병관리청 안내를 따랐습니다. 30분은 담석 통증이 흔히 이어지는 시간일 뿐, 기다려 보라는 기준이 아닙니다. 의식이 흐려지거나 혼자 움직이기 어려우면 119에 연락하세요.*
+*증상 설명은 질병관리청 안내를, 몇 시간 이어지는 통증·구토·열·오한·황달이 있으면 바로 진료받으라는 기준은 미국 국립당뇨병·소화기·신장질환연구소(NIDDK) 안내를 따랐습니다. 30분은 담석 통증이 흔히 이어지는 시간일 뿐, 기다려 보라는 기준이 아닙니다. 의식이 흐려지거나 혼자 움직이기 어려우면 119에 연락하세요.*
 
 담석이 담관을 막으면 급성 담관염이 생겨 복통, 황달, 열이 함께 나타날 수 있습니다. 질병관리청은 이런 합병증을 방치하면 위험하다고 안내합니다. 담석이 췌장액이 나가는 길까지 막으면 췌장염이 오기도 합니다.
 
@@ -146,6 +147,7 @@ imageAlt: "소파에 앉아 오른쪽 윗배에 손을 대고 있는 50대 여�
 - [KBS 생로병사의 비밀 공식 유튜브 — 산고 같은 복통과 담도를 막는 담석(2023년 10월 18일 방송)](https://www.youtube.com/watch?v=ESNHTsXpokA)
 - [KBS 생로병사의 비밀 공식 유튜브 — 담낭을 떼어도 괜찮을까(2023년 10월 18일 방송)](https://www.youtube.com/watch?v=MlF4wPD8spA)
 - [질병관리청 국가건강정보포털 — 담석증](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6735)
+- [미국 국립당뇨병·소화기·신장질환연구소(NIDDK) — Symptoms & Causes of Gallstones](https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/symptoms-causes)
 
 ### 참고 문헌
 
