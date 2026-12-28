@@ -3,7 +3,7 @@ title: "생로병사의 비밀 945회 당뇨병 전단계 수치·혈당 낮추�
 slug: "saengro-945-prediabetes-blood-sugar"
 description: "생로병사의 비밀 945회 당뇨병 전단계 편. 공복혈당·당화혈색소 기준과 빠른 식사, 식후 과일, 식후 바로 눕기 같은 습관을 고치는 법을 질병관리청 기준과 연구로 알려 드립니다."
 date: "2025-04-02"
-updatedDate: "2026-11-29"
+updatedDate: "2026-12-28"
 status: "published"
 category: "sugar"
 program: "생로병사의 비밀"
@@ -124,7 +124,7 @@ KBS 1TV 「생로병사의 비밀」 945회 '당뇨병 전단계, 당신의 식�
 
 생활습관 효과를 보여 준 대표 연구도 있습니다. 미국에서 혈당이 높은 3,234명을 무작위로 나눈 연구(2002년)에서, 체중 7% 감량과 주 150분 운동을 목표로 한 생활습관 개선군은 평균 2.8년 동안 당뇨병 발생이 위약군보다 58% 적었습니다. 참여자 평균 체질량지수가 34로 비만한 사람이 많았던 연구라, 우리나라 50대 이후에게 똑같은 효과가 난다고 볼 수는 없습니다.
 
-근육을 키우는 운동은 [근감소증 근력 운동법](/posts/guhasin-11-sarcopenia-exercise/)도 참고해 보세요. 액상과당 음료 줄이기는 [통풍 요산 정상수치·낮추는 법](/posts/saengro-964-gout-uric-acid/) 글에서도 다룹니다.
+근육을 키우는 운동은 [근감소증 근력 운동법](/posts/guhasin-11-sarcopenia-exercise/)도 참고해 보세요. 액상과당 음료 줄이기는 [통풍 요산 정상수치·낮추는 법](/posts/saengro-964-gout-uric-acid/) 글에서도 다룹니다. 밥 양을 살피는 법과 밥 대신 빵·국수·고구마를 먹을 때의 양은 [당뇨 식사법과 밥 양](/posts/saengro-661-diabetes-diet-rice-portion/) 글에서 볼 수 있습니다.
 
 ## 이런 분은 꼭 의사와 상의하세요
 
@@ -134,7 +134,7 @@ KBS 1TV 「생로병사의 비밀」 945회 '당뇨병 전단계, 당신의 식�
 - 무릎·허리 통증이나 심장 질환이 있다면 운동 강도를 의사와 먼저 정하세요.
 - 콩팥 질환이 있으면 단백질·과일 섭취량을 의료진과 상의해야 합니다.
 
-혈당 관리는 다른 건강 문제와도 이어집니다. 질병관리청은 당뇨병을 백내장 위험을 높이는 질환으로, 또 몸이 가려울 수 있는 원인 질환의 하나로 안내합니다. 더 궁금하다면 [백내장 초기증상](/posts/mumul-2025-09-15-cataract-early-symptoms/), [노인 소양증 원인](/posts/saengro-1012-senile-pruritus-itching/), [돌발성 난청 증상과 골든타임](/posts/saengro-1011-sudden-hearing-loss/), [중성지방 정상수치·낮추는 법](/posts/saengro-2023-03-29-triglycerides/) 글을 함께 보세요. 당뇨로 발 감각이 둔한 분이 족욕·찜질을 조심해야 하는 이유는 [발바닥 통증 원인](/posts/saengro-1007-plantar-fasciitis-foot-pain/) 글에 있습니다.
+혈당 관리는 다른 건강 문제와도 이어집니다. 질병관리청은 당뇨병을 백내장 위험을 높이는 질환으로, 또 몸이 가려울 수 있는 원인 질환의 하나로 안내합니다. 더 궁금하다면 [백내장 초기증상](/posts/mumul-2025-09-15-cataract-early-symptoms/), [노인 소양증 원인](/posts/saengro-1012-senile-pruritus-itching/), [돌발성 난청 증상과 골든타임](/posts/saengro-1011-sudden-hearing-loss/), [중성지방 정상수치·낮추는 법](/posts/saengro-2023-03-29-triglycerides/) 글을 함께 보세요. 당뇨로 발 감각이 둔한 분이 족욕·찜질을 조심해야 하는 이유는 [발바닥 통증 원인](/posts/saengro-1007-plantar-fasciitis-foot-pain/) 글에 있습니다. 당뇨병이 있을 때 생기기도 하는 오십견은 [오십견 증상과 스트레칭](/posts/saengro-1018-frozen-shoulder-symptoms/) 글에서 다룹니다.
 
 ## 정리: 전단계는 되돌릴 기회가 있는 시기
 
