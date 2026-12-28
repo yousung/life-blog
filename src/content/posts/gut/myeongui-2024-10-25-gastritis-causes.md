@@ -3,7 +3,7 @@ title: "명의 2024년 10월 25일 위염 증상과 원인｜헬리코박터·�
 slug: "myeongui-2024-10-25-gastritis-causes"
 description: "EBS 명의 위염 편. 위염은 헬리코박터균·진통제·술 같은 공격인자와 위를 지키는 힘의 균형이 깨질 때 생깁니다. 증상만으로는 알기 어려워 40세 이상은 2년마다 국가 위내시경 검진을 챙기는 것이 좋습니다."
 date: "2024-10-25"
-updatedDate: "2026-12-28"
+updatedDate: "2026-12-29"
 status: "published"
 category: "gut"
 program: "명의"
@@ -122,7 +122,7 @@ EBS 「명의」 '위염에서 해방되고 싶은 당신에게'(2024년 10월 2
 <figcaption>식후 가벼운 계단 오르기처럼 생활 속 움직임을 늘려 보세요(이해를 돕기 위한 삽화)</figcaption>
 </figure>
 
-위산이 식도로 올라와 가슴이 타는 듯한 증상이 함께 있다면 [역류성 식도염 생활습관](/posts/guhasin-31-acid-reflux-habits/) 글도 참고하세요. 명치나 오른쪽 윗배가 갑자기 아파 30분 이상 이어진다면 담석 통증일 수도 있으니 그날 진료를 받고, [담석증 증상](/posts/saengro-2023-10-18-gallstone-symptoms/) 글도 확인해 보세요.
+위산이 식도로 올라와 가슴이 타는 듯한 증상이 함께 있다면 [역류성 식도염 생활습관](/posts/guhasin-31-acid-reflux-habits/) 글도 참고하세요. 명치나 오른쪽 윗배 통증은 담석 때문에 생기기도 합니다. 어떤 증상이 나타나고 언제 진료를 받아야 하는지는 [담석증 증상](/posts/saengro-2023-10-18-gallstone-symptoms/) 글에서 확인해 보세요.
 
 ## 정리: 소화제로 버티지 말고 원인을 찾으세요
 
